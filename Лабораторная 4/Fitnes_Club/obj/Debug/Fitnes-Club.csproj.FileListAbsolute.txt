@@ -1,0 +1,210 @@
+D:\Source\Fitnes_Club\bin\Debug\Fitnes-Club.exe.config
+D:\Source\Fitnes_Club\bin\Debug\Fitnes-Club.exe
+D:\Source\Fitnes_Club\bin\Debug\Fitnes-Club.pdb
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Source\Fitnes_Club\bin\Debug\Npgsql.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Buffers.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Collections.Immutable.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Memory.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Numerics.Vectors.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Text.Json.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Threading.Channels.dll
+D:\Source\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Source\Fitnes_Club\bin\Debug\System.ValueTuple.dll
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Source\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Source\Fitnes_Club\bin\Debug\Npgsql.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Buffers.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Collections.Immutable.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Memory.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Numerics.Vectors.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Text.Json.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Threading.Channels.xml
+D:\Source\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Source\Fitnes_Club\bin\Debug\System.ValueTuple.xml
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.AssemblyReference.cache
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Properties.Resources.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.GenerateResource.cache
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CoreCompileInputs.cache
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CopyComplete
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.exe
+D:\Source\Fitnes_Club\obj\Debug\Fitnes-Club.pdb
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Abonement.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Main.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.LogIn.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.BD.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Client.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Journal.resources
+D:\Source\Fitnes_Club\obj\Debug\Fitnes_Club.Staff.resources
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Fitnes-Club.exe.config
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Fitnes-Club.exe
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Fitnes-Club.pdb
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Npgsql.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Buffers.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Collections.Immutable.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Memory.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Numerics.Vectors.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Text.Json.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Threading.Channels.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.ValueTuple.dll
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\Npgsql.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Buffers.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Collections.Immutable.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Memory.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Numerics.Vectors.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Text.Json.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Threading.Channels.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\ТППО\9-11\Fitnes_Club\bin\Debug\System.ValueTuple.xml
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.AssemblyReference.cache
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.SuggestedBindingRedirects.cache
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Main.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.LogIn.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.BD.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Properties.Resources.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.GenerateResource.cache
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CoreCompileInputs.cache
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CopyComplete
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.exe
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.pdb
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Employees.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Qualification.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Payrates.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Record.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes_Club.Statement.resources
+C:\ТППО\9-11\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.ResolveComReference.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.AssemblyReference.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.SuggestedBindingRedirects.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.ResolveComReference.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes_Club.Properties.Resources.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.GenerateResource.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CoreCompileInputs.cache
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.exe
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.pdb
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Fitnes-Club.exe.config
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Fitnes-Club.exe
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Fitnes-Club.pdb
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Npgsql.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Buffers.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Collections.Immutable.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Memory.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Text.Json.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Threading.Channels.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.ValueTuple.dll
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\Npgsql.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Buffers.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Collections.Immutable.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Memory.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Text.Json.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Threading.Channels.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\bin\Debug\System.ValueTuple.xml
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CopyComplete
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.CreateRecordForm.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Result.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.PlaceCreate.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Transetkas.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Place.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Zenomorphs.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Hydromorphs.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Geomorphs.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Trophomorphs.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Climotoforms.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.LifeForm.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Family.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Biomorphs.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Main.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.LogIn.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.BD.resources
+C:\Users\sergk\OneDrive\Рабочий стол\kursovaia\Fitnes_Club\obj\Debug\Botany.Plants.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Fitnes-Club.exe.config
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Fitnes-Club.exe
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Fitnes-Club.pdb
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Npgsql.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Buffers.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Collections.Immutable.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Memory.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Text.Json.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Threading.Channels.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.ValueTuple.dll
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\Npgsql.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Buffers.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Collections.Immutable.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Memory.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Text.Json.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Threading.Channels.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\bin\Debug\System.ValueTuple.xml
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.AssemblyReference.cache
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.SuggestedBindingRedirects.cache
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.ResolveComReference.cache
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Main.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.LogIn.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.BD.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes_Club.Properties.Resources.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.GenerateResource.cache
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CoreCompileInputs.cache
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.csproj.CopyComplete
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.exe
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Fitnes-Club.pdb
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Museums.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Exhibitions.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Exhibits.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Exhibit_Types.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Countries.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Cities.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Exhibition_Themes.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Exhibition_Halls.resources
+C:\Users\sergk\OneDrive\Рабочий стол\Духнич\Бд\Лабораторная 4\Fitnes_Club\obj\Debug\Botany.Authors.resources
